@@ -1,5 +1,5 @@
 /* Offline cache for the five-file GitHub Pages build. */
-const CACHE_NAME = 'chongshika-github-pages-v1';
+const CACHE_NAME = 'chongshika-github-pages-v1.1.0';
 const APP_SHELL = [
   './',
   './index.html',
